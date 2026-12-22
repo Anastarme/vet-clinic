@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ветеринарная клиника</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loginPage">
+        <h1>Ветеринарная клиника</h1>
+        <h2>Авторизация</h2>
+        <form id="loginForm">
+            <label for="login">Логин</label>
+            <input type="text" id="login" placeholder="Введите логин">
+
+            <label for="password">Пароль</label>
+            <input type="password" id="password" placeholder="Введите пароль">
+
+            <button type="submit">Войти</button>
+
+            <p id="loginError"></p>
+        </form>
+    </div> 
+    <div id="mainPage" hidden>
+        <h1>Ветеринарная клиника</h1>
+        <button id="showCart">Корзина</button><h2>Каталог услуг</h2>
+
+        <div class="filters">
+            <input type="search" id="search" placeholder="Поиск по названию" aria-label="Поиск по названию">
+            <input type="number" id="minPrice" placeholder="Цена от, ₽" aria-label="Цена от">
+            <input type="number" id="maxPrice" placeholder="Цена до, ₽" aria-label="Цена до">
+            <button id="searchButton">Найти</button>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Название услуги</th>
+                    <th>Цена</th>
+                    <th>Действия</th>
+                </tr>
+            </thead>
+            <tbody id="servicesTable">
+            </tbody>
+        </table>
+    </div>
+
+    <div id="cartPage" hidden>
+        <button id="cartBack">Назад</button>
+        <h2>Корзина</h2>
+        <p id="cartStatus" role="status"></p>
+        <div id="cartList"></div>
+        <p id="cartTotal"></p>
+    </div>
+    <div id="editPage" hidden>
+        <h2>Изменение услуги</h2>
+
+        <label for="editTitle">Название услуги</label>
+        <input type="text" id="editTitle">
+
+        <label for="editPrice">Стоимость услуги</label>
+        <input type="number" id="editPrice" step="0.01">
+
+        <button id="saveButton">Сохранить</button>
+        <button id="backButton">Назад</button>
+
+        <p id="editError"></p>
+    </div>
+    <form id="bookingPage" hidden>
+        <h2>Запись на приём</h2>
+        <p id="chosenService"></p>
+        <label for="pet">Питомец</label>
+        <select id="pet" required></select>
+        <label for="vet">Ветеринар</label>
+        <select id="vet" required></select>
+        <label for="visitDate">Дата приёма</label>
+        <input id="visitDate" type="date" max="9999-12-31" required>
+        <label for="visitTime">Время приёма</label>
+        <input id="visitTime" type="time" required>
+        <p id="bookingError" role="alert"></p>
+        <button id="addService" type="submit">Добавить в корзину</button>
+        <button id="bookingBack" type="button">Назад</button>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
+

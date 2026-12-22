@@ -1,0 +1,163 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+#loginPage {
+    width: 300px;
+    margin: 100px auto;
+}
+h1 {
+    color: #28664d;
+    font-size: 24px;
+}
+h2 {
+    font-size: 20px;
+    text-align: center;
+}
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px;
+    box-sizing: border-box;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #28664d;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+#loginError, #editError, #bookingError {
+    color: #b42318;
+}
+
+#editPage, #bookingPage {
+    max-width: 400px;
+    margin: 60px auto;
+}
+
+#backButton, #bookingBack {
+    margin-top: 10px;
+    background-color: #e0e5e2;
+    color: #263d35;
+}
+
+#mainPage {
+    max-width: 860px;
+    margin: 32px auto;
+    padding: 0 12px;
+    color: #233832;
+}
+#mainPage h1 {
+    font-size: 17px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #ccd9d2;
+}
+#mainPage h1::before {
+    content: "+";
+    background: #28664d;
+    color: white;
+    padding: 1px 6px;
+    margin-right: 9px;
+    border-radius: 5px;
+}
+#mainPage h2 {
+    text-align: left;
+    font-size: 26px;
+    margin: 28px 0 18px;
+}
+.filters {
+    display: grid;
+    grid-template-columns: 3fr 1fr 1fr 100px;
+    gap: 10px;
+}
+.filters input {
+    min-width: 0;
+    margin: 0;
+    padding: 11px;
+    border: 1px solid #c6d1cc;
+}
+#mainPage input, #mainPage button {
+    border-radius: 5px;
+    font-size: 14px;
+}
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: white;
+}
+th, td {
+    border-bottom: 1px solid #dfe6e2;
+    padding: 12px 16px;
+    text-align: left;
+}
+th {
+    background: #e2eee8;
+    color: #28523f;
+    font-size: 14px;
+}
+th:last-child, td:last-child {
+    width: 1%;
+    white-space: nowrap;
+    text-align: center;
+}
+td button {
+    width: auto;
+    padding: 9px 14px;
+}
+td button:first-child {
+    background: transparent;
+    color: #28664d;
+    margin-right: 6px;
+}
+td button:first-child:hover {
+    background: #e2eee8;
+}
+button:hover {
+    background: #1c503b;
+}
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+@media (max-width: 680px) {
+    .filters { grid-template-columns: 1fr 1fr; }
+    #search, #searchButton { grid-column: span 2; }
+    th, td { padding: 8px 5px; font-size: 14px; }
+    td:first-child { overflow-wrap: anywhere; }
+    td:nth-child(2) { white-space: nowrap; }
+    td button { display: block; width: 100%; padding: 8px; }
+}
+
+#showCart, #cartBack {
+    float: right;
+    width: auto;
+    padding: 9px 18px;
+    border-radius: 5px;
+}
+#cartPage {
+    max-width: 700px;
+    margin: 32px auto;
+    padding: 0 12px;
+}
+#cartPage h2 {
+    text-align: left;
+    line-height: 36px;
+}
+#cartList article {
+    padding: 16px;
+    background: white;
+    border-bottom: 1px solid #dfe6e2;
+    line-height: 1.6;
+}
+#cartList span {
+    float: right;
+    margin-left: 10px;
+}
+#cartTotal {
+    text-align: right;
+    font-weight: bold;
+    color: #28664d;
+}
