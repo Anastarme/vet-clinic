@@ -1,0 +1,6 @@
+@VetClinicApi_HostAddress = http://localhost:5069
+
+GET {{VetClinicApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
